@@ -1,0 +1,53 @@
+/* Container for the code block in Preview */
+.custom-java-theme pre {
+  background-color: var(--code-bg) !important;
+  border-radius: 8px;
+  padding: 16px;
+  color: var(--code-text);
+}
+
+/* Java Syntax Tokens */
+.token.keyword {
+  color: var(--code-keyword) !important;
+} /* public, void */
+.token.function {
+  color: var(--code-func) !important;
+} /* test, println */
+.token.string {
+  color: var(--code-string) !important;
+} /* "Hello World" */
+.token.class-name {
+  color: var(--code-text) !important;
+} /* System */
+.token.punctuation {
+  color: var(--code-text) !important;
+} /* (), {}; */
+.token.operator {
+  color: var(--code-keyword) !important;
+} /* = , . */
+.token.number {
+  color: var(--code-number) !important;
+} /* 10, 0xff */
+
+.token.comment {
+  color: var(--code-comment) !important;
+  font-style: italic;
+}
+
+/* Editor Component Overrides (Input Side) */
+.w-md-editor {
+  background-color: var(--content-editor-bg) !important;
+}
+.w-md-editor-text-pre .token.keyword {
+  color: var(--code-keyword) !important;
+}
+.w-md-editor-text-pre .token.function {
+  color: var(--code-func) !important;
+}
+.w-md-editor-text-pre .token.string {
+  color: var(--code-string) !important;
+}
+
+.wmde-markdown h1 {
+  border-bottom: 1px solid var(--preview-h1-border) !important;
+}

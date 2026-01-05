@@ -1,0 +1,226 @@
+@import 'tailwindcss';
+
+@theme {
+  /* UI Aliases */
+  --color-main: var(--main-bg);
+  --color-menu: var(--menu-bg);
+  --color-menu-border: var(--menu-border-color);
+  --color-sidebar: var(--sidebar-bg);
+  --color-sidebar-border: var(--sidebar-border-color);
+
+  /* Search Bar Aliases */
+  --color-sidebar-search-bar: var(--sidebar-search-bar);
+  --color-sidebar-search-bar-text: var(--sidebar-search-bar-text);
+  --color-sidebar-search-bar-border: var(--sidebar-search-bar-border);
+  --color-sidebar-search-bar-focus: var(--sidebar-search-bar-focus);
+  --color-sidebar-search-bar-text-focus: var(--sidebar-search-bar-text-focus);
+  --color-sidebar-search-bar-border-focus: var(--sidebar-search-bar-border-focus);
+
+  /* Note Icon */
+  --color-note-icon-bg: var(--note-icon-bg);
+  --color-note-icon-text: var(--note-icon-text);
+  --color-note-icon-hover-bg: var(--note-icon-hover-bg);
+  --color-note-icon-hover-text: var(--note-icon-hover-text);
+
+  
+  /* EditorTabMenu */
+   --color-editortab-menu-bg: var(--editortab-menu-bg);
+   --color-editortab-menu-border: var(--editortab-menu-border);
+   --color-tab-active-border: var(--tab-active-border);
+
+  /* Content */
+  --color-editor: var(--content-editor-bg);
+  --color-preview: var(--content-preview-bg);
+  --color-preview-border: var(--content-preview-border-color);
+
+  /* Syntax Aliases */
+  --color-syntax-bg: var(--code-bg);
+  --color-syntax-keyword: var(--code-keyword);
+  --color-syntax-func: var(--code-func);
+  --color-syntax-string: var(--code-string);
+  --color-preview-h1: var(--preview-h1-border);
+}
+
+/* --- THEMES --- */
+
+/* Nocturne (Default) */
+[data-theme='nocturne'],
+:root {
+  --main-bg: #2b2957;
+  --menu-bg: #12102c;
+  --menu-border-color: #12102c;
+
+  /* Sidebar */
+  --sidebar-bg: #17153b;
+  --sidebar-border-color: #12102c;
+
+  /* Search Bar */
+  --sidebar-search-bar: #1e1c44;
+  --sidebar-search-bar-text: #e5e7eb;
+  --sidebar-search-bar-border: #2e2b5f;
+  --sidebar-search-bar-focus: #252250;
+  --sidebar-search-bar-text-focus: #6b7280;
+  --sidebar-search-bar-border-focus: #6366f180;
+
+  /* Note Icon */
+  --note-icon-bg: rgba(255, 255, 255, 0.05);
+  --note-icon-text: #6b7280;
+  --note-icon-hover-bg: rgba(99, 102, 241, 0.1);
+  --note-icon-hover-text: #818cf8;
+
+  /* EditorTabMenu */
+  --editortab-menu-bg: #17153b;
+  --editortab-menu-border: #12102c;
+  --tab-active-border: #818cf8;
+
+  /* Content */
+  --content-editor-bg: #2b2957;
+  --content-preview-bg: #2b2957;
+  --content-preview-border-color: #12102c;
+
+  /* Syntax */
+  --code-bg: #1e1e3f;
+  --code-keyword: #ff79c6;
+  --code-func: #50fa7b;
+  --code-string: #f1fa8c;
+  --code-text: #f8f8f2;
+  --code-comment: #6272a4;
+  --code-number: #bd93f9;
+  --preview-h1-border: rgba(255, 255, 255, 0.2);
+
+  /* Scrollbar */
+  --scrollbar-track: #2b2957;
+  --scrollbar-thumb: #12102ca2;
+}
+
+/* Emerald */
+[data-theme='emerald'] {
+  --main-bg: #064e3b;
+  --menu-bg: #022c22;
+  --menu-border-color: #10b981;
+
+  /* Sidebar */
+  --sidebar-bg: #022c22;
+  --sidebar-border-color: #10b981;
+
+  /* Search Bar */
+  --sidebar-search-bar: #043e30;
+  --sidebar-search-bar-text: #e5e7eb;
+  --sidebar-search-bar-border: #065f46;
+  --sidebar-search-bar-focus: #054d3b;
+  --sidebar-search-bar-text-focus: #6b7280;
+  --sidebar-search-bar-border-focus: #10b98180;
+
+  /* Note Icon */
+  --note-icon-bg: rgba(255, 255, 255, 0.05);
+  --note-icon-text: #6b7280;
+  --note-icon-hover-bg: rgba(16, 185, 129, 0.1);
+  --note-icon-hover-text: #34d399;
+
+  /* EditorTabMenu */
+  --editortab-menu-bg: #022c22;
+  --editortab-menu-border: #10b981;
+  --tab-active-border: #10b981;
+
+  /* Content */
+  --content-editor-bg: #064e3b;
+  --content-preview-bg: #064e3b;
+  --content-preview-border-color: #10b981;
+
+  /* Syntax */
+  --code-bg: #022c22;
+  --code-keyword: #34d399;
+  --code-func: #fbbf24;
+  --code-string: #6ee7b7;
+  --code-text: #ecfdf5;
+  --code-comment: #4b5563;
+  --code-number: #a78bfa;
+  --preview-h1-border: #10b98180;
+
+  /* Scrollbar */
+  --scrollbar-track: #064e3b;
+  --scrollbar-thumb: #10b98188;
+}
+
+/* Monolith */
+[data-theme='monolith'] {
+  --main-bg: #0f172a;
+  --menu-bg: #020617;
+  --menu-border-color: #1e293b;
+
+  /* Sidebar */
+  --sidebar-bg: #020617;
+  --sidebar-border-color: #0f172a;
+
+  /* Search Bar */
+  --sidebar-search-bar: #0f172a;
+  --sidebar-search-bar-text: #e5e7eb;
+  --sidebar-search-bar-border: #1e293b;
+  --sidebar-search-bar-focus: #162035;
+  --sidebar-search-bar-text-focus: #6b7280;
+  --sidebar-search-bar-border-focus: #60a5fa80;
+
+  /* Note Icon */
+  --note-icon-bg: rgba(255, 255, 255, 0.05);
+  --note-icon-text: #6b7280;
+  --note-icon-hover-bg: rgba(71, 85, 105, 0.2);
+  --note-icon-hover-text: #94a3b8;
+
+  /* EditorTabMenu */
+  --editortab-menu-bg: #020617;
+  --editortab-menu-border: #0f172a;
+  --tab-active-border: #60a5fa;
+
+  /* Content */
+  --content-editor-bg: #0f172a;
+  --content-preview-bg: #0f172a;
+  --content-preview-border-color: #334155;
+
+  /* Syntax */
+  --code-bg: #020617;
+  --code-keyword: #60a5fa;
+  --code-func: #818cf8;
+  --code-string: #2dd4bf;
+  --code-text: #f1f5f9;
+  --code-comment: #475569;
+  --code-number: #f472b6;
+  --preview-h1-border: #334155;
+
+  /* Scrollbar */
+  --scrollbar-track: #0f172a;
+  --scrollbar-thumb: #334155;
+}
+
+@layer base {
+  #root {
+    @apply h-full;
+  }
+  html,
+  body {
+    @apply h-full select-none bg-transparent font-mono antialiased overflow-hidden;
+    color: var(--code-text);
+  }
+}
+
+/* Windows Dragging */
+header {
+  -webkit-app-region: drag;
+}
+button {
+  -webkit-app-region: no-drag;
+}
+
+/* Theme-Aware Scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--scrollbar-track);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  filter: brightness(1.2);
+}
